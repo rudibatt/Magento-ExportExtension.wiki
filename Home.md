@@ -1,0 +1,1 @@
+See https://github.com/rudibatt/Magento-ExportExtension/wiki/Usage
