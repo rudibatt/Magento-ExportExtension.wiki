@@ -1,1 +1,1 @@
-See https://github.com/rudibatt/Magento-ExportExtension/wiki/Usage
+See the [Usage](https://github.com/rudibatt/Magento-ExportExtension/wiki/Usage) page
